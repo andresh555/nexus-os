@@ -1,0 +1,8 @@
+{
+  "apiKey": "PREENCHA_COM_O_API_KEY_DO_SEU_PROJETO_FIREBASE",
+  "authDomain": "seu-projeto.firebaseapp.com",
+  "projectId": "seu-projeto-id",
+  "storageBucket": "seu-projeto.appspot.com",
+  "messagingSenderId": "000000000000",
+  "appId": "1:000000000000:web:0000000000000000000000"
+}

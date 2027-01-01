@@ -1,0 +1,173 @@
+{
+  "at": "2027-01-01T19:45:21.450Z",
+  "passed": 33,
+  "total": 33,
+  "results": [
+    {
+      "name": "Login local entra na área de trabalho (sem config Firebase = modo local)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Indicador de salvamento visível na barra de tarefas",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Indicador confirma \"Salvo\" em repouso",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Files abre com conteúdo inicial (semente)",
+      "ok": true,
+      "detail": "Documentos, boas-vindas.txt"
+    },
+    {
+      "name": "mkdir no Terminal aparece imediatamente no Files aberto",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Pasta criada no Files aparece no ls do Terminal",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Editor sinaliza \"alterações não salvas\" ao digitar",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Fechar janela logo após editar grava o rascunho no armazenamento (flush pós-desmontagem)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Ao reabrir o arquivo, o texto editado antes de fechar está lá",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Ctrl+S mostra confirmação \"Arquivo salvo\" após o armazenamento confirmar",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Indicador volta a \"Salvo\" após a gravação",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Após recarregar, sessão local é restaurada e indicador fica \"Salvo\"",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Após recarregar, a pasta atual (fs.cwd = Projetos) foi preservada",
+      "ok": true,
+      "detail": "Este PC Projetos"
+    },
+    {
+      "name": "Após recarregar, a pasta Projetos continua no Files",
+      "ok": true,
+      "detail": "Documentos, Nova pasta, Projetos, boas-vindas.txt"
+    },
+    {
+      "name": "Após recarregar, o conteúdo salvo (Ctrl+S) do arquivo foi preservado",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Chaves persistidas seguem namespace por usuário (nexus.v1:<uid>:*)",
+      "ok": true,
+      "detail": "{\"nodes\":\"nexus.v1:local-1463fui:fs.nodes\",\"cwd\":\"nexus.v1:local-1463fui:fs.cwd\"}"
+    },
+    {
+      "name": "Falha de gravação (cota) muda o indicador para \"Não salvo\"",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Aviso (toast) de falha ao salvar é exibido",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Nada foi confirmado no armazenamento enquanto falha",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Painel de detalhes mostra o conjunto e a causa da falha",
+      "ok": true,
+      "detail": "Salvamento Fechar Armazenamento local do navegador (localStorage) Arquivos — gravação O armazenamento está cheio. Exclua arquivos grandes ou"
+    },
+    {
+      "name": "Após \"Tentar novamente\" o indicador confirma \"Salvo\"",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Nova tentativa grava de fato a alteração pendente (contém \"Falha\")",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Após recarregar, a pasta \"Falha\" (gravada na nova tentativa) existe",
+      "ok": true,
+      "detail": "Documentos, Falha, Nova pasta, Projetos, boas-vindas.txt"
+    },
+    {
+      "name": "Dado corrompido mostra erro visível em vez de sobrescrever em silêncio",
+      "ok": true,
+      "detail": "Não foi possível carregar seus dados Os dados de \"fs.cwd\" estão corrompidos e não puderam ser lidos. O conteúdo original foi preservado. Tentar novamente Redefi"
+    },
+    {
+      "name": "Redefinir apenas o conjunto corrompido restaura o Files sem perder os arquivos",
+      "ok": true,
+      "detail": "Documentos, Falha, Nova pasta, Projetos, boas-vindas.txt"
+    },
+    {
+      "name": "Indicador volta a \"Salvo\" após redefinir",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Exportar backup baixa JSON v2 com os conjuntos persistidos",
+      "ok": true,
+      "detail": "keys=fs.nodes,terminal.history arquivo=nexus-backup-2027-01-01.json"
+    },
+    {
+      "name": "Backup contém os dados reais (Projetos e Falha)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Importar backup mostra relatório de restauração",
+      "ok": true,
+      "detail": "2 conjunto(s) restaurado(s)"
+    },
+    {
+      "name": "Após importar, o estado do backup volta (Projetos sim, DepoisDoBackup não)",
+      "ok": true,
+      "detail": "Documentos, Falha, Nova pasta, Projetos, boas-vindas.txt"
+    },
+    {
+      "name": "Outro usuário local NÃO vê os dados do primeiro (sem Projetos/Falha)",
+      "ok": true,
+      "detail": "Documentos, boas-vindas.txt"
+    },
+    {
+      "name": "Ao voltar ao primeiro usuário, os dados dele continuam intactos",
+      "ok": true,
+      "detail": "Documentos, Falha, Nova pasta, Projetos, boas-vindas.txt"
+    },
+    {
+      "name": "Sem erros inesperados de página/console durante o roteiro",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "consoleErrors": []
+}

@@ -1,0 +1,153 @@
+{
+  "baseUrl": "http://127.0.0.1:4173/",
+  "results": [
+    {
+      "name": "Tela de boot exibida inicialmente",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Tela de login carregada após boot",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Entrada local leva à área de trabalho",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Ícones dos aplicativos na área de trabalho (8)",
+      "ok": true,
+      "detail": "encontrados: 8"
+    },
+    {
+      "name": "Relógio da barra de tarefas visível",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Menu Iniciar abre com os 8 apps",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Escape fecha o menu Iniciar",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Janela aberta: NEXUS Files",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Janela aberta: NEXUS Notes",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Janela aberta: NEXUS Calendar",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Janela aberta: NEXUS Terminal",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Janela aberta: NEXUS Settings",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Janela aberta: NEXUS Store",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Janela aberta: NEXUS Browser",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Janela aberta: Calculadora",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Duas janelas abertas simultaneamente",
+      "ok": true,
+      "detail": "contagem=2"
+    },
+    {
+      "name": "Janela arrastada pela barra de título",
+      "ok": true,
+      "detail": "dx=-260 dy=79"
+    },
+    {
+      "name": "Redimensionamento altera largura/altura",
+      "ok": true,
+      "detail": "w=900 h=600"
+    },
+    {
+      "name": "Minimizar remove a janela da tela",
+      "ok": true,
+      "detail": "contagem=0"
+    },
+    {
+      "name": "Clique na barra restaura a janela minimizada",
+      "ok": true,
+      "detail": "contagem=1"
+    },
+    {
+      "name": "Maximizar aplica classe de janela maximizada",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Restaurar do maximizado volta à janela normal",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Terminal lista comandos e cria pasta virtual",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Terminal pwd navega na árvore virtual",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Terminal rejeita operadores de shell",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Calculadora: 7 + 8 = 15 via teclado físico",
+      "ok": true,
+      "detail": "valor=15"
+    },
+    {
+      "name": "Busca global retorna aplicativos",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Enter na busca abre o aplicativo selecionado",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Janela no celular cabe na largura da tela",
+      "ok": true,
+      "detail": "w=378 x=8 right=386"
+    }
+  ],
+  "errors": [],
+  "total": 29,
+  "passed": 29
+}

@@ -1,0 +1,28 @@
+{
+  "at": "2027-01-01T19:24:53.314Z",
+  "passed": 4,
+  "total": 4,
+  "results": [
+    {
+      "name": "Config gerada da Secrets coloca o app em modo nuvem (login e-mail + senha)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Tela de login em nuvem não exibe o aviso de modo local",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Falha de autenticação no projeto inexistente é mostrada ao usuário (sem travar)",
+      "ok": true,
+      "detail": "Falha na autenticação (auth/api-key-not-valid.-please-pass-a-valid-api-key.)."
+    },
+    {
+      "name": "Permanece na tela de login após falha",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "pageErrors": []
+}

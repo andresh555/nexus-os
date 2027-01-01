@@ -1,0 +1,40 @@
+rules_version = '2';
+
+// NEXUS OS — regras de segurança do Cloud Firestore (plano Spark gratuito).
+//
+// Princípio: cada usuário só acessa a própria árvore users/{uid}.
+//   users/{uid}/data/{key}                         → notas, agenda, preferências, histórico…
+//   users/{uid}/fs/meta                            → metadados dos arquivos (sem conteúdo)
+//   users/{uid}/fs/meta/files/{nodeId}/parts/{partId} → conteúdo de cada arquivo, em partes
+//
+// Não existe leitura pública, não existe escrita de outro usuário e qualquer
+// outro documento/coleção fica negado por padrão.
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function isOwner(uid) {
+      return request.auth != null && request.auth.uid == uid;
+    }
+
+    // Documentos pequenos do perfil.
+    match /users/{uid}/data/{key} {
+      allow read, write: if isOwner(uid);
+    }
+
+    // Metadados do sistema de arquivos virtual.
+    match /users/{uid}/fs/meta {
+      allow read, write: if isOwner(uid);
+    }
+
+    // Conteúdo de cada arquivo: um documento por parte (≤ ~400 KB cada).
+    match /users/{uid}/fs/meta/files/{nodeId}/parts/{partId} {
+      allow read, write: if isOwner(uid);
+    }
+
+    // Qualquer outro documento/coleção fica negado por padrão.
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}
